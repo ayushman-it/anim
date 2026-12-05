@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Snehal Sutar’s portfolio for design, development and product marketing.">
+<title>Snehal Sutar · Design, Development &amp; Marketing</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src='vendor/gsap.min.js'></script>
+<script defer src='vendor/ScrollTrigger.min.js'></script>
+<script defer src='vendor/three.min.js'></script>
+<script defer src='motion.js'></script>
+</head>
+<body id="top">
+<a class="skip" href="#about">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Snehal Sutar, home"><span aria-hidden="true">✳</span> SS</a>
+  <nav aria-label="Main navigation"><a href="#process">Process</a><a href="#growth">Growth</a><a href="#work">Work</a><a href="#play">Play</a><a href="#contact">Contact</a></nav>
+  <button class="copy" type="button" data-copy>Copy demo email</button>
+</header>
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-pin">
+      <div class="glyphs" aria-hidden="true"></div>
+      <div class="hero-copy"><h1 id="hero-title">I design, build<br><span>&amp; launch.</span></h1><p>Website design, web development and product marketing.</p></div>
+      <p class="hero-next" aria-hidden="true">Hi, I’m Snehal.<br><span>Here’s how I work.</span></p>
+      <div class="stage">
+        <canvas class="portrait" width="520" height="630" role="img" aria-label="Illustrated face formed from code characters"></canvas>
+        <button class="hat" type="button" aria-label="Toss the purple beanie"><canvas width="420" height="240" aria-hidden="true"></canvas></button>
+        <span class="signature" aria-hidden="true">Snehal Sutar ↖</span>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to introduction"><i></i></a>
+      <div class="hero-progress" aria-hidden="true"><i></i></div>
+    </div>
+  </section>
+  <section class="intro panel" id="about">
+    <div class="wrap"><h2 data-reveal>I turn <mark>ideas</mark> into<br><span>websites people can use</span><br>and products they can <mark>find.</mark></h2></div>
+  </section>
+  <section class="process" id="process" aria-labelledby="process-title">
+    <div class="process-pin">
+      <div class="wrap">
+        <h2 id="process-title"><span class="asterisk" aria-hidden="true">✳</span> Three skills,<br><span>one launch.</span></h2>
+        <div class="steps" role="group" aria-label="Process steps">
+          <button type="button" aria-pressed="true">Design</button><button type="button" aria-pressed="false">Develop</button><button type="button" aria-pressed="false">Launch</button>
+        </div>
+        <div class="frame">
+          <div class="chrome"><i></i><i></i><i></i><span>From brief to browser</span></div>
+          <div class="screens">
+            <article class="screen design"><div class="wire"><b></b><i></i><i></i><i></i></div><div><h3>Website design</h3><p>Layouts, visual styles and responsive prototypes for landing pages and product sites.</p></div></article>
+            <article class="screen develop"><div class="code" aria-hidden="true">&lt;main&gt;<br> &nbsp;&lt;h1&gt;Hello!&lt;/h1&gt;<br>&lt;/main&gt;</div><div><h3>Web development</h3><p>Accessible websites with responsive layouts and interactive details.</p></div></article>
+            <article class="screen launch"><div class="chart" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div><h3>Product marketing</h3><p>Positioning, landing page copy and launch campaigns that help customers understand your offer.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="panel" id="growth">
+    <div class="wrap"><h2 data-reveal>From first look<br><span>to first action.</span></h2>
+      <div class="journey">
+        <div class="journey-progress" aria-hidden="true"><i></i></div>
+        <article data-reveal><small>Discover</small><h3>Who is it for?</h3><p>Identify the people who need the product and the language they use for that need.</p></article>
+        <article data-reveal><small>Understand</small><h3>What does it do?</h3><p>Show the benefit and give people enough detail to decide whether it fits.</p></article>
+        <article data-reveal><small>Act</small><h3>What’s next?</h3><p>Give visitors a clear next step they can take on any screen.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="panel work" id="work">
+    <div class="wrap"><h2 data-reveal>Selected <span>concepts.</span></h2><p>Sample projects across design, development and marketing.</p>
+      <div class="projects">
+        <article data-reveal><div class="project-art bloom" aria-hidden="true">✿</div><small>Design concept</small><h3>Bloom Studio</h3><p>A visual identity and booking page for a floral studio.</p></article>
+        <article data-reveal><div class="project-art tempo" aria-hidden="true">◒</div><small>Development concept</small><h3>Tempo</h3><p>A responsive dashboard for tracking daily habits.</p></article>
+        <article data-reveal><div class="project-art zest" aria-hidden="true">✴</div><small>Marketing concept</small><h3>Zest</h3><p>A launch page and messaging concept for a sparkling drink.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="panel play" id="play">
+    <div class="wrap"><h2 data-reveal>Play <span>with type.</span></h2>
+      <label for="weight">Font weight <output id="weight-value">700</output></label>
+      <input id="weight" type="range" min="200" max="800" value="700" step="10">
+      <div class="type-stage">
+        <div class="specimen" contenteditable="plaintext-only" role="textbox" aria-label="Editable type specimen" spellcheck="false">Make it move.</div>
+        <div class="type-tiles" aria-hidden="true"><span>Ag</span><span>&amp;</span><span>✳</span><span>{ }</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-main">
+      <h2 data-reveal>Let’s talk about<br><span>your project.</span></h2>
+      <div class="contact-actions" data-reveal>
+        <small>Demo email</small>
+        <p class="contact-address">hello@snehalsutar.example</p>
+        <button class="copy" type="button" data-copy>Copy demo email</button>
+        <details><summary>Coffee with me</summary><p>Coffee bookings aren’t open yet.</p></details>
+      </div>
+    </div>
+    <div class="footer-bar"><a class="brand" href="#top"><span aria-hidden="true">✳</span> Snehal Sutar</a><button class="motion-toggle" type="button" aria-pressed="false" hidden>Scroll effects</button><a class="back-top" href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+    <div class="footer-wordmark" aria-hidden="true">Snehal Sutar</div>
+    <p role="status" class="sr" id="copy-status"></p>
+  </div>
+</footer>
+</body>
+</html>
